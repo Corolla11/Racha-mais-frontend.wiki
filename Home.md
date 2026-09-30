@@ -1,3 +1,5 @@
+[Documento no docs](https://docs.google.com/document/d/1q36f3RbgoHIGvwQUsFrZZShNiorOBFjo7h18rAtjdwY/edit?usp=sharing)
+
 # Bem-vindo à Wiki do Racha+ (RachaMais)
 
 O **Racha+** é uma plataforma centralizada projetada para otimizar a organização de atividades coletivas e automatizar a gestão financeira e divisão de despesas (rachas) entre participantes em tempo real. O sistema mitiga gargalos clássicos de comunicação, informalidade, inadimplência e complexidade logística na prestação de contas de grupos.
